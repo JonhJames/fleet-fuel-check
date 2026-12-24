@@ -1,0 +1,11 @@
+{
+  "name": "fleet-fuel-check",
+  "version": "0.1.0",
+  "description": "Read fleet fuel card exports (Brazilian format) and flag spending anomalies: implausible odometers, low km/l, repeated fills, over-tank fills and overpriced stations.",
+  "main": "src/index.js",
+  "bin": { "fleet-fuel-check": "bin/fleet-fuel-check.js" },
+  "scripts": { "test": "node --test test/*.test.js" },
+  "keywords": ["fleet", "fuel", "fuel-card", "brazil", "pluxee", "anomaly-detection"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
